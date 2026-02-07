@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Interactive Garden Planner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🌱 Interactive Garden Planner</h1>
+<p>Design your garden smartly</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#planner">Garden</a></li>
+<li><a href="#reminders">Reminders</a></li>
+<li><a href="#about">About</a></li>
+
+</ul>
+<button id="themeToggle">🌙 Dark Mode</button>
+</nav>
+
+<section id="settings">
+<h2>Garden Settings</h2>
+
+<form id="gardenForm">
+<label>Climate</label>
+<select id="climate" required>
+<option value="">Select climate</option>
+<option value="tropical">Tropical</option>
+<option value="dry">Dry</option>
+<option value="temperate">Temperate</option>
+</select>
+
+<label>Soil</label>
+<select id="soil" required>
+<option value="">Select soil</option>
+<option value="sandy">Sandy</option>
+<option value="clay">Clay</option>
+<option value="loam">Loam</option>
+</select>
+
+<button type="submit">Get Recomendation And Suitable Plants for this climate and soil</button>
+</form>
+
+<div id="message"></div>
+</section>
+
+<section id="planner">
+<h2>Garden Planner</h2>
+<div id="plantList"></div>
+<div id="gardenArea">Drop plants here</div>
+</section>
+
+<section id="reminders">
+<h2>Watering Alarm Reminders</h2>
+<ul id="alarmList"></ul>
+<audio id="alarmSound" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+
+</section>
+
+<section id="about">
+<h2>About</h2>
+<p><strong>System Name:</strong> Interactive Garden Planner</p>
+<p><strong>Name:</strong> Fadxi Ahmed Ibrahim</p>
+<p><strong>ID:</strong> C52410037</p>
+<p><strong>Class:</strong> CM241</p>
+<p><strong>Phone:</strong> 077777777777</p>
+<p><strong>Email:</strong> fadxi@gmail.com</p>
+
+</section>
+
+<footer>
+<p>© 2026 Garden Planner</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
